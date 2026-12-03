@@ -1,0 +1,34 @@
+/* SkyhoundSpeech.rc - version resource and icon for SkyhoundSpeech.exe (keep SERVER_VERSION in SkyhoundSpeech.c the same) */
+
+#include <winver.h>
+
+1 ICON "..\\..\\install\\art\\speech.ico"	/* drawn by install\art\make_art.py */
+
+VS_VERSION_INFO VERSIONINFO
+ FILEVERSION 1,0,0,0
+ PRODUCTVERSION 1,0,0,0
+ FILEFLAGSMASK 0x3fL
+ FILEFLAGS 0x0L
+ FILEOS VOS_NT_WINDOWS32
+ FILETYPE VFT_APP
+ FILESUBTYPE VFT2_UNKNOWN
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "040904b0"
+        BEGIN
+            VALUE "CompanyName", "Skyhound LLC"
+            VALUE "FileDescription", "Skyhound Speech Server (Kokoro voices)"
+            VALUE "FileVersion", "1.0.0"
+            VALUE "InternalName", "SkyhoundSpeech"
+            VALUE "LegalCopyright", "Copyright (C) 2026 Skyhound LLC"
+            VALUE "OriginalFilename", "SkyhoundSpeech.exe"
+            VALUE "ProductName", "Skyhound Speech Server"
+            VALUE "ProductVersion", "1.0.0"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x409, 1200
+    END
+END

@@ -1,0 +1,71 @@
+Skyhound Speech Server 1.0.0
+Copyright (C) 2026 Skyhound LLC
+
+This program is free software: you can redistribute it and/or modify it
+under the terms of the GNU General Public License as published by the
+Free Software Foundation, either version 3 of the License, or (at your
+option) any later version. See licenses\GPL-3.0.txt.
+
+This program is distributed in the hope that it will be useful, but
+WITHOUT ANY WARRANTY; without even the implied warranty of
+MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU
+General Public License for more details.
+
+Complete corresponding source code for this program and for the
+sherpa-onnx-c-api.dll included with it (including espeak-ng) is
+available at: https://github.com/theskyhound/skyhound-speech-server
+
+Third-party components (full license texts are in the licenses folder):
+
+Kokoro-82M voice model (kokoro-multi-lang-v1_0)
+  Apache License 2.0 (licenses\Apache-2.0.txt)
+  https://huggingface.co/hexgrad/Kokoro-82M
+  Packaged for sherpa-onnx:
+  https://github.com/k2-fsa/sherpa-onnx/releases/tag/tts-models
+
+sherpa-onnx 1.13.8 (sherpa-onnx-c-api.dll)
+  sherpa-onnx source: Apache License 2.0 (licenses\Apache-2.0.txt)
+  The DLL as distributed includes espeak-ng and is therefore
+  distributed under GPL-3.0-or-later.
+  https://github.com/k2-fsa/sherpa-onnx (tag v1.13.8)
+  Also compiled into the DLL:
+    espeak-ng (see below)
+    piper-phonemize, commit f3ff95afc03640bc1399e113e83361192a2fafb4
+      MIT License, Copyright (c) 2023 Michael Hansen
+      (licenses\piper-phonemize-MIT.txt)
+      https://github.com/csukuangfj/piper-phonemize
+    uni-algo (used by piper-phonemize)
+      MIT License or public domain (licenses\uni-algo-LICENSE.txt)
+    kaldi-native-fbank 1.22.3
+      Apache License 2.0 (licenses\Apache-2.0.txt)
+      https://github.com/csukuangfj/kaldi-native-fbank
+    kaldi-decoder 0.3.0 and kaldifst 1.8.0
+      Apache License 2.0 (licenses\Apache-2.0.txt)
+      https://github.com/k2-fsa/kaldi-decoder, https://github.com/k2-fsa/kaldifst
+    OpenFst 1.8.5, Copyright 2005-2026 Google LLC
+      Apache License 2.0 (licenses\Apache-2.0.txt)
+      https://github.com/csukuangfj/openfst (tag v1.8.5-2026-07-09)
+    Eigen 3.4.0 (used by kaldi-decoder)
+      Mozilla Public License 2.0 (licenses\eigen-MPL-2.0.txt)
+      Source: https://gitlab.com/libeigen/eigen (tag 3.4.0)
+    simple-sentencepiece 0.7
+      Apache License 2.0 (licenses\Apache-2.0.txt)
+      https://github.com/pkufool/simple-sentencepiece
+    JSON for Modern C++ 3.12.0, Copyright (c) 2013-2025 Niels Lohmann
+      MIT License (licenses\nlohmann-json-MIT.txt)
+      https://github.com/nlohmann/json
+    hclust-cpp (fastcluster), Copyright 2011 Daniel Muellner,
+    2018 Christoph Dalitz
+      BSD 2-Clause License (licenses\hclust-cpp-BSD-2.txt)
+      https://github.com/csukuangfj/hclust-cpp
+
+espeak-ng (compiled into sherpa-onnx-c-api.dll) and espeak-ng-data
+  GNU General Public License 3.0 or later (licenses\GPL-3.0.txt)
+  Its Unicode character data: Unicode license (licenses\espeak-ng-UCD.txt)
+  Source used: https://github.com/csukuangfj/espeak-ng
+  commit ed530aa113046142eb5115cf2fc9157854d0ffe1
+
+ONNX Runtime 1.28.2 (onnxruntime.dll)
+  MIT License (licenses\onnxruntime-MIT.txt)
+  Third-party notices: licenses\onnxruntime-ThirdPartyNotices.txt
+  https://github.com/microsoft/onnxruntime

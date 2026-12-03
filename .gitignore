@@ -1,0 +1,24 @@
+# Only the sources go into git: the model, SDKs, downloads, built files and logs stay out.
+*
+!.gitignore
+!LICENSE
+!README.md
+!NOTICES.txt
+!src/
+!src/**
+src/**/obj/
+src/**/x64/
+src/**/*.obj
+src/**/*.exe
+src/**/*.dll
+src/**/*.lib
+src/**/*.wav
+src/**/*.log
+!install/
+install/*
+!install/SkyhoundSpeech.nsi
+!install/licenses/
+!install/licenses/*
+!install/art/
+!install/art/*
+install/art/*.png
